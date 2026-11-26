@@ -1,0 +1,64 @@
+{
+  "pipeline_version": "1.0",
+  "criteria_version": "1.0",
+  "criteria_sha256": "b6d4f423c0ed5eba9198e5960123b6dcf1b84845d19dbf4812df60fbecd287c8",
+  "bundle": "2026-11-26-customer-service-staffing",
+  "deck_file": "Customer service staffing.pptx",
+  "deck_sha256": "6d143395e522cbc672cd0c4ba1d80150a505c1ef2627a6ba7c8e0b121f78554f",
+  "stage": "ready-for-human",
+  "attempts": {
+    "stage1": 1,
+    "stage2": 1
+  },
+  "history": [
+    {
+      "at": "2026-11-26T16:12:43+00:00",
+      "event": "created",
+      "detail": "from 01-inbox/Customer service staffing.pptx"
+    },
+    {
+      "at": "2026-11-26T16:12:43+00:00",
+      "event": "stage1-started",
+      "detail": "5 slides extracted"
+    },
+    {
+      "at": "2026-11-26T16:13:15+00:00",
+      "event": "stage1-completed",
+      "detail": "{\"document_type\": \"advice\", \"verdict\": \"Minor changes\", \"high\": 0, \"medium\": 4, \"low\": 2, \"changes\": 6, \"edits\": 3}"
+    },
+    {
+      "at": "2026-11-26T16:13:15+00:00",
+      "event": "stage2-started",
+      "detail": ""
+    },
+    {
+      "at": "2026-11-26T16:13:15+00:00",
+      "event": "moved-to-ready-for-human",
+      "detail": ""
+    }
+  ],
+  "slide_count": 5,
+  "fingerprints": {
+    "extracted.md": "fe1799230f4f408ebdb6d300c63e73a8bfaa1a312b27e41e485420400bfca9e7",
+    "Customer service staffing.pptx": "6d143395e522cbc672cd0c4ba1d80150a505c1ef2627a6ba7c8e0b121f78554f",
+    "Customer service staffing (revised).pptx": "2756ad2a02987ee0db094e58ae2212ed809ebeb063e3319ee38bdf2cccbcfee6",
+    "extracted-revised.md": "08e3167685cf77245b4eac836c4695731b730ce2777c614cf47406a943918dac",
+    "REVIEW.md": "2c39ddf9c2449a7c8410a2ec828a0ad802eaf3f0e9f41590b8f1876c2a994798",
+    "CHANGELOG.md": "a476177fef136152d771a89abd404568c78723c8818b2dd76214c53b8af0037a",
+    "QUALITY-CHECK.md": "c0a1de58ff3c596ce69f47bd4bf8674763ce98733a56bdc472a399e89b6f8872"
+  },
+  "revised_deck_file": "Customer service staffing (revised).pptx",
+  "stage1_result": {
+    "document_type": "advice",
+    "verdict": "Minor changes",
+    "high": 0,
+    "medium": 4,
+    "low": 2,
+    "changes": 6,
+    "edits": 3
+  },
+  "stage2_result": {
+    "qc_verdict": "PASS",
+    "qc_no": []
+  }
+}

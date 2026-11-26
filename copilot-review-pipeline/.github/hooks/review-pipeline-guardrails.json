@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "python3 _system/scripts/guard.py",
+        "powershell": "python _system/scripts/guard.py",
+        "timeoutSec": 15
+      }
+    ],
+    "agentStop": [
+      {
+        "type": "command",
+        "bash": "python3 _system/scripts/stop_check.py",
+        "powershell": "python _system/scripts/stop_check.py",
+        "timeoutSec": 30
+      }
+    ]
+  }
+}

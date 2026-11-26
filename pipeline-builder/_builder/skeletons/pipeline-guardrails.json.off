@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "python3 _system/scripts/pipeline_guard.py",
+        "powershell": "python _system/scripts/pipeline_guard.py",
+        "timeoutSec": 15
+      }
+    ]
+  }
+}
